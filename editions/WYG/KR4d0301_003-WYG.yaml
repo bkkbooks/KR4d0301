@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0301/WYG/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 𤓰廬集余讀四靈詩愛其清而不枯淡而有味及觀𤓰廬詩則清而又清淡而益淡始看若易而意味深長自成一家不入四靈隊也葢四靈詩雖擺脱塵滓然其或仕或客未免與世接猶未純乎淡也若𤓰廬則終身隱約不求人知其所為詩若淳音淡泊自有餘韻其分數又髙矣此水心先生之所稱賞而諸靈之所推遜而待以別席也𤓰廬没後其詩始出而求者益衆平生所為詩不多其子峻輩始収拾僅得幾篇旋鋟諸板以應好事者之求峻以明經進士為常徳郡博士亦喜吟哦工字畫雅有父風而出處異矣淳祐丙午夏五東畎老人曹豳題
+  hash: sha256:b616e1d2ac4ac1429bf7d0995b9cac9459c3626e7feb3d7d0fc728908c99a25e
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0301_WYG_003-1a, image: WYG1171/WYG1171-0220c.png}
+metadata:
+  title: 瓜廬集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:03:22.464392'
+  juan_title: 跋
+  source:
+    repository: kanripo
+    path: KR4d0301/KR4d0301_003.txt
+hash: sha256:0b83fd29134a5a3d100b69ec4fee2751a87702c5ae20cc7cffecce4245c1381b
